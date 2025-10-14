@@ -1,0 +1,281 @@
+/* Cart Page Container */
+.cart-page-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+.breadcrumb a {
+  text-decoration: none;
+  color: #000;
+}
+.breadcrumb span {
+  color: #d94343;
+  font-weight: 500;
+}
+
+/* Cart Table */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+.cart-table th {
+  text-align: left;
+  padding: 12px;
+  background: #f9f9f9;
+  font-weight: 600;
+}
+.cart-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+.cart-page-container .product-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-direction: row;
+  text-align: left;
+  position: relative;
+}
+
+.product-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-page-container .product-image {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.cart-page-container .remove-btn {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  background: #ff4444;
+  border: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.cart-page-container .remove-btn:hover {
+  background: #cc0000;
+}
+.quantity-input {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Actions (Return + Update) */
+.cart-actions {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0 40px;
+}
+.return-btn,
+.update-btn {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  margin-right: 60px;
+}
+.update-btn:hover {
+  background: #000;
+  color: white;
+}
+.return-btn:hover {
+  background: #f5f5f5;
+}
+
+/* Coupon + Cart Total (grid layout) */
+.coupon-and-total {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 30px;
+  align-items: start;
+}
+
+/* Coupon Box */
+.coupon-container {
+  /* display: flex; */
+  gap: 30px;
+}
+.coupon-input1 {
+  /* flex: 1; */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.apply-coupon-btn1 {
+  background: #d94343;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 20px;
+}
+.apply-coupon-btn:hover {
+  background: #b53030;
+}
+
+/* Cart Total Box */
+.cart-total {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 6px;
+  position: relative;
+  right: 60px;
+}
+.cart-total h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.total-row.total {
+  font-weight: bold;
+  font-size: 16px;
+}
+.checkout-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #d94343;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.checkout-btn:hover {
+  background: #b53030;
+}
+
+/* Override any conflicting styles from details page */
+.cart-page-container * {
+  direction: ltr;
+  text-align: left;
+}
+
+.cart-page-container .product-info {
+  direction: ltr !important;
+  text-align: left !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.cart-page-container .product-image {
+  width: 60px !important;
+  height: 60px !important;
+  object-fit: contain !important;
+  border-radius: 6px !important;
+  border: 1px solid #ddd !important;
+}
+
+.cart-page-container .remove-btn {
+  background: transparent !important;
+  border: none !important;
+  font-size: 18px !important;
+  color: red !important;
+  cursor: pointer !important;
+}
+
+/* ========================= RESPONSIVE BREAKPOINTS ========================= */ /* Tablet */
+@media (max-width: 1024px) {
+  .coupon-and-total {
+    grid-template-columns: 1fr;
+  }
+  .cart-total {
+    position: relative;
+    right: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+  }
+} /* Mobile */
+@media (max-width: 768px) {
+  .cart-table th,
+  .cart-table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .product-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .quantity-input {
+    width: 50px;
+  }
+} /* Small Mobile */
+@media (max-width: 480px) {
+  .breadcrumb {
+    font-size: 12px;
+  }
+  .apply-coupon-btn{
+    position: relative;
+    left: 30px;
+  }
+  .return-btn,
+  .update-btn,
+  .apply-coupon-btn1,
+  .checkout-btn {
+    font-size: 12px;
+    padding: 8px 14px;
+    position: relative;
+    
+  }
+  .apply-coupon-btn1{
+    position: relative;
+    left: 33px;
+  }
+  .coupon-input1 {
+    position: relative;
+    left: 23px;
+  }
+  .return-btn,
+  .update-btn{
+    position: relative;
+    left: 25px;
+  }
+  .cart-total h3 {
+    font-size: 16px;
+  }
+}

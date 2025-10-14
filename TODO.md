@@ -1,0 +1,1 @@
+- [x] Update src/routes/provider.tsx to use createHashRouter instead of createBrowserRouter

@@ -1,0 +1,245 @@
+.page-container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.story-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+    align-items: flex-start;
+    margin-bottom: 80px;
+}
+
+.story-text-container {
+    flex: 1;
+    width: 525px;
+    height: 336px;
+    margin-top: 100px;
+
+}
+
+.story-text-container h1 {
+    font-size: 54px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #000;
+    font-family: 'Inter', sans-serif;
+
+}
+
+.story-text-container p {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 24px;
+    font-family: 'Inter', sans-serif;
+
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    /* Removed fixed width and height for responsiveness */
+}
+
+.page-image{
+    width: 100%;
+    height: auto; /* Changed from 100% to auto to maintain aspect ratio */
+    object-fit: cover;
+    border-radius: 8px;
+    max-width: 100%; /* Ensure it doesn't overflow */
+}
+
+
+.border-icon {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 140px;
+}
+
+
+.pp1, .pp2, .pp3, .pp4 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+
+.pp2 {
+    background-color: #DB4444;
+
+}
+
+.pp2 h1{
+    color: #fff;
+}
+.pp2 p{
+    color: #fff;
+}
+.border-icon .page-two{
+
+    background-color: white;
+    box-shadow: 0 0 0 1px #999,
+                0 0 0 10px #e0e0e05a;
+}
+
+
+
+.border-icon img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    background-color: #000;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #999,
+                0 0 0 10px #e0e0e0;
+}
+
+.border-icon h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 10px 0 5px 0;
+}
+.persons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 140px;
+}
+
+
+.p1, .p2, .p3 {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.persons img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 24px;
+    background-color: #F5F5F5;
+    padding: 0;
+}
+
+.persons h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #000;
+}
+
+.persons p {
+    font-size: 16px;
+    margin: 0 0 24px 0;
+    color: #000;
+}
+
+.icons {
+    display: flex;
+    gap: 16px;
+}
+
+.icons .icon {
+     background-color: #fff;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+
+.features-section {
+    display: flex;
+    justify-content: center;
+    gap: 88px;
+    width: 100%;
+    /* margin-top: 100px; */
+    margin-bottom: 100px;
+}
+
+
+.b1, .b2, .b3 {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: none;
+}
+
+.features-section img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+    background-color: #000;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #999,
+                0 0 0 10px #E0E0E0;
+}
+
+.features-section h1 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.features-section p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #000;
+
+}
+
+
+@media (max-width: 900px) {
+    .story-section {
+        flex-direction: column-reverse;
+        gap: 40px;
+    }
+
+    .story-text-container {
+        max-width: 100%;
+        width: auto; /* Make width flexible */
+        height: auto; /* Make height flexible */
+        margin-top: 0; /* Adjust margin for mobile */
+    }
+
+    .image-section {
+        width: 100%; /* Ensure full width on mobile */
+    }
+
+    .border-icon,
+    .persons {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 80px;
+    }
+
+    .p1, .p2, .p3 {
+        align-items: center;
+        text-align: center;
+    }
+
+    .features-section {
+        flex-direction: column;
+        gap: 60px;
+        margin-top: 40px;
+    }
+}
